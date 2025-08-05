@@ -35,7 +35,7 @@ Create a terminal-based To-Do List app that allows users to :
 1. Clone or download the project.
 2. Open your terminal or VS Code terminal.
 3. Run the app :
-            python todo.py
+    python todo.py
 
 ## 📋 Features
 
